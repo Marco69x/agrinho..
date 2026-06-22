@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Conexão: Campo e Cidade</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <img id="img" src="images (2).jpeg">
+        <h1>A Conexão entre o Campo e a Cidade</h1>
+        <p>Como a tecnologia rural abastece os grandes centros urbanos</p>
+    </header>
+
+    <main class="container">
+        <section class="card" id="campo-card">
+            <img src="trator-campo.jpeg" alt="Super trator moderno no campo" class="imagem-projeto">
+            <h2>O Campo Moderno</h2>
+            <p>O ambiente rural hoje é sinônimo de alta tecnologia. Máquinas gigantescas e automatizadas garantem a produção de alimentos em larga escala para sustentar as cidades.</p>
+            <button onclick="mostrarDetalhes('campo')">Saiba Mais</button>
+        </section>
+
+        <section class="card" id="cidade-card">
+            <img src="desfile-tratores.webp" alt="Grande desfile de tratores em Santa Catarina" class="imagem-projeto">
+            <h2>A Integração e o Consumo</h2>
+            <p>A produção do campo viaja até as cidades, movimentando feiras, indústrias e grandes eventos rurais que aproximam a cultura do interior do público urbano.</p>
+            <button onclick="mostrarDetalhes('cidade')">Saiba Mais</button>
+        </section>
+    </main>
+
+    <div id="modal" class="modal oculto">
+        <div class="modal-conteudo">
+            <span class="botao-fechar" onclick="fecharModal()">&times;</span>
+            <h3 id="modal-titulo">Título</h3>
+            <p id="modal-texto">Texto informativo...</p>
+        </div>
+    </div>
+
+    <footer>
+        <p>&copy; 2026 - Trabalho Escolar sobre Campo e Cidade</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
